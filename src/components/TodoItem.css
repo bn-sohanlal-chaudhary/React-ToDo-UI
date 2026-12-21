@@ -1,0 +1,78 @@
+.todo-item {
+  display: flex;
+  min-height: 60px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px;
+  border: 1px solid #e8edf5;
+  border-radius: 10px;
+  padding: 10px 12px 10px 16px;
+  background: #fff;
+  box-shadow: 0 2px 6px rgb(15 23 42 / 3%);
+}
+
+.todo-task-name {
+  min-width: 0;
+  overflow-wrap: anywhere;
+  line-height: 1.45;
+}
+
+.todo-item-completed .todo-task-name {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.todo-actions {
+  display: flex;
+  flex-shrink: 0;
+  gap: 5px;
+}
+
+.todo-btn-delete {
+  color: #b91c1c;
+  background: #fef2f2;
+}
+
+.todo-btn-delete:hover {
+  color: #991b1b;
+  background: #fee2e2;
+}
+
+.todo-edit-form {
+  display: flex;
+  width: 100%;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-edit-input {
+  min-width: 0;
+  flex: 1;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  padding: 9px 10px;
+}
+
+.todo-btn-save {
+  color: #fff;
+  background: #2563eb;
+}
+
+.todo-btn-save:hover {
+  background: #1d4ed8;
+}
+
+@media (max-width: 600px) {
+  .todo-item {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .todo-actions {
+    width: 100%;
+  }
+
+  .todo-actions .todo-btn {
+    flex: 1;
+  }
+}
