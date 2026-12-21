@@ -1,0 +1,18 @@
+.todo-list {
+  margin: 0;
+  padding: 8px 24px;
+  list-style: none;
+}
+
+.todo-empty {
+  margin: 0;
+  padding: 36px 20px;
+  color: #6b7280;
+  text-align: center;
+}
+
+@media (max-width: 600px) {
+  .todo-list {
+    padding: 8px 16px;
+  }
+}
