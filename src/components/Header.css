@@ -1,0 +1,25 @@
+.todo-header {
+  margin-bottom: 30px;
+}
+
+.todo-eyebrow {
+  margin: 0 0 8px;
+  color: #2563eb;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+}
+
+.todo-title {
+  margin: 0;
+  color: #172033;
+  font-size: clamp(2rem, 8vw, 2.5rem);
+  letter-spacing: -0.045em;
+  line-height: 1.15;
+}
+
+.todo-subtitle {
+  margin: 10px 0 0;
+  color: #737d90;
+  font-size: 0.96rem;
+}

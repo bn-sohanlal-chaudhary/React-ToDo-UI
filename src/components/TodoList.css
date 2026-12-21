@@ -1,0 +1,18 @@
+.todo-list {
+  display: grid;
+  gap: 10px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.todo-empty-message {
+  margin: 30px 0;
+  padding: 22px 12px;
+  color: #737d90;
+  background: #f8faff;
+  border: 1px dashed #dfe4ee;
+  border-radius: 12px;
+  font-size: 0.94rem;
+  text-align: center;
+}
