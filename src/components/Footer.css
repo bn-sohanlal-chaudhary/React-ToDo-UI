@@ -1,0 +1,10 @@
+.todo-footer {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 24px;
+  padding-top: 16px;
+  color: #8992a2;
+  border-top: 1px solid #edf0f5;
+  font-size: 0.78rem;
+}
