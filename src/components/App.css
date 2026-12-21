@@ -1,0 +1,26 @@
+.todo-app {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+}
+
+.todo-main {
+  width: min(100% - 32px, 640px);
+  margin: 0 auto;
+  padding: 64px 0 40px;
+  flex: 1;
+}
+
+.todo-card {
+  overflow: hidden;
+  border: 1px solid #e5eaf2;
+  border-radius: 16px;
+  background: #fff;
+  box-shadow: 0 12px 32px rgb(31 41 55 / 8%);
+}
+
+@media (max-width: 600px) {
+  .todo-main {
+    padding-top: 40px;
+  }
+}

@@ -1,0 +1,66 @@
+.todo-item {
+  display: flex;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  border-bottom: 1px solid #edf0f5;
+}
+
+.todo-item:last-child {
+  border-bottom: 0;
+}
+
+.todo-task {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.todo-task-completed {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.todo-actions,
+.todo-edit-form {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.todo-edit-form {
+  width: 100%;
+}
+
+.todo-edit-input {
+  flex: 1;
+}
+
+.todo-sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  clip-path: inset(50%);
+}
+
+@media (max-width: 600px) {
+  .todo-item {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16px 0;
+  }
+
+  .todo-actions {
+    width: 100%;
+  }
+
+  .todo-actions .todo-button {
+    flex: 1;
+    padding-right: 8px;
+    padding-left: 8px;
+  }
+}

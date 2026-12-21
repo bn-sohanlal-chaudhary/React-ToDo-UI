@@ -48,4 +48,10 @@ All contributors, including AI coding agents, must follow these rules for every 
 - The PR description must include a "README Compliance" checklist confirming each rule above was followed.
 
 ## Features
-_To be updated by contributors._
+- Add tasks while rejecting empty or whitespace-only names.
+- View an empty-state message or the current task list.
+- Mark tasks done or undo completion, edit task names, and delete tasks.
+- Use the task manager on desktop and mobile screens.
+
+## Footer
+The page footer displays the current year and the application name.
