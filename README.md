@@ -113,4 +113,6 @@ Rules:
 - The PR description must include a "README Compliance" checklist confirming each rule above was followed, including the Site-wide Rules and Color Themes.
 
 ## Features
-_To be updated by contributors._
+- Add, edit, complete, undo, and delete daily tasks.
+- Switch instantly between five color themes.
+- Use the responsive, keyboard-accessible task interface on mobile and desktop.
