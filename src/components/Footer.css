@@ -1,0 +1,7 @@
+.todo-footer {
+  width: 100%;
+  min-height: 1rem;
+  margin-top: auto;
+  background-color: var(--todo-card);
+  border-top: 1px solid var(--todo-muted);
+}

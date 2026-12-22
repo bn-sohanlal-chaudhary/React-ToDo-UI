@@ -1,0 +1,46 @@
+.todo-theme-switcher {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.todo-theme-dot {
+  position: relative;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.todo-theme-dot::before {
+  position: absolute;
+  inset: 10px;
+  border-radius: 50%;
+  content: "";
+}
+
+.todo-theme-dot[aria-pressed="true"] {
+  box-shadow: 0 0 0 2px var(--todo-text);
+}
+
+.todo-theme-dot-light::before {
+  background-color: var(--todo-theme-light);
+}
+
+.todo-theme-dot-dark::before {
+  background-color: var(--todo-theme-dark);
+}
+
+.todo-theme-dot-ocean::before {
+  background-color: var(--todo-theme-ocean);
+}
+
+.todo-theme-dot-sunset::before {
+  background-color: var(--todo-theme-sunset);
+}
+
+.todo-theme-dot-forest::before {
+  background-color: var(--todo-theme-forest);
+}
