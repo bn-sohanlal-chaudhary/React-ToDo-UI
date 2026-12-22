@@ -113,4 +113,14 @@ Rules:
 - The PR description must include a "README Compliance" checklist confirming each rule above was followed, including the Site-wide Rules and Color Themes.
 
 ## Features
-_To be updated by contributors._
+- Add tasks while preventing empty or whitespace-only entries.
+- View an empty-state message and manage a task list.
+- Mark tasks complete or pending, edit their names, and delete them.
+- Use a responsive interface on desktop and mobile screens.
+
+## Project Scripts
+```bash
+npm install
+npm run dev
+npm run build
+```
