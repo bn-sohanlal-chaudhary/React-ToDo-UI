@@ -1,0 +1,20 @@
+.todo-theme-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: 0.5rem;
+}
+
+.todo-theme-button {
+  width: 44px;
+  min-height: 44px;
+  padding: 0;
+  border: 2px solid var(--todo-primary);
+  border-radius: 50%;
+  background-color: var(--todo-primary);
+}
+
+.todo-theme-button[aria-pressed='true'] {
+  outline: 2px solid var(--todo-text);
+  outline-offset: 2px;
+}

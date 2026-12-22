@@ -1,0 +1,13 @@
+.todo-app {
+  display: flex;
+  min-height: 100vh;
+  flex-direction: column;
+  background-color: var(--todo-bg);
+  color: var(--todo-text);
+}
+
+.todo-main {
+  width: min(100% - 2rem, 600px);
+  margin: 2rem auto;
+  flex: 1;
+}
