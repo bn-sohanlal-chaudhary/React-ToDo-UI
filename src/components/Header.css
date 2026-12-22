@@ -1,0 +1,21 @@
+.todo-header {
+  background-color: var(--todo-card);
+  border-bottom: 1px solid var(--todo-muted);
+}
+
+.todo-header-content {
+  display: flex;
+  width: min(100% - 2rem, 600px);
+  min-height: 5rem;
+  margin: 0 auto;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-block: 0.75rem;
+}
+
+.todo-title {
+  margin: 0;
+  font-size: clamp(1.25rem, 5vw, 1.75rem);
+}

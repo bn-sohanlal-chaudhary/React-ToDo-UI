@@ -113,4 +113,7 @@ Rules:
 - The PR description must include a "README Compliance" checklist confirming each rule above was followed, including the Site-wide Rules and Color Themes.
 
 ## Features
-_To be updated by contributors._
+- Add, edit, complete, undo, and delete tasks, with whitespace-only names rejected.
+- Switch instantly between five accessible color themes.
+- Responsive, keyboard-accessible task management with a clear empty state.
+- Keep tasks in React state; no backend or external UI dependencies are required.
