@@ -2,6 +2,8 @@
 
 A simple To-Do application built with React to manage daily tasks.
 
+Author: bn-sohanlal-chaudhary
+
 ## Tech Stack
 - React (functional components only)
 - React Hooks (`useState`) for state management
