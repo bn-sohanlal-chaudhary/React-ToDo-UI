@@ -1,6 +1,6 @@
 # React-ToDo-UI
 
-A simple To-Do application built with React to manage daily tasks.
+A React-based to-do interface for managing daily tasks with customizable color themes.
 
 ## Tech Stack
 - React (functional components only)
